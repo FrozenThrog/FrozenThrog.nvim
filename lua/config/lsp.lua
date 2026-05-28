@@ -7,5 +7,8 @@ vim.pack.add{
 vim.lsp.enable({
     'lua_ls',
     'gdscript',
+    'rust_analyzer',
+    'roslyn_ls',
+    'clangd',
 })
 
