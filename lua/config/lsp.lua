@@ -4,5 +4,8 @@ vim.pack.add{
 }
 
 -- Enable LSP servers
-vim.lsp.enable('gdscript')
+vim.lsp.enable({
+    'lua_ls',
+    'gdscript',
+})
 
